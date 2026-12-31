@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "search-viral-new-location"
+version = "0.1.0"
+description = "Find viral / newly opened places with evidence-first validation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+search-viral-new-location = "search_viral_new_location.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
